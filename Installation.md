@@ -17,7 +17,7 @@ Laravel 5.8.28
 
 1. Clone GitHub repo for this project locally
 
-    ```git clone https://github.com/DmitriiSmolkin/energotour```
+    ```git clone https://github.com/streetfocus/energotour```
 2. cd into your project
 
     ```cd energotour```
