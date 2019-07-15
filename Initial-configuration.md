@@ -10,4 +10,4 @@ Route: ```/management```
 
 **Notes:**
 
-By default (from initial "Laravel 5.2.28" commit), registration has been disabled, and the initial home controller was changed to the management controller.
+By default (from initial "Laravel 5.2.28" commit), registration has been disabled, and the initial home controller has been replaced by the management controller.
