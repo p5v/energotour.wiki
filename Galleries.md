@@ -1,0 +1,1 @@
+Note: [Content adding logic](https://github.com/DmitriiSmolkin/energotour/wiki/Content-adding-logic)
