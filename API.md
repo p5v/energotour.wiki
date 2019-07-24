@@ -16,7 +16,3 @@ API Routes stored in ```routes/api.php```.
 
 ```/api/properties``` - the collection of all properties<br>
 ```/api/properties/{id}``` - the collection of place id's with a specified property ID
-
-```/api/prices``` - the collection of all prices
-
-```/api/discounts``` - the collection of all discounts
